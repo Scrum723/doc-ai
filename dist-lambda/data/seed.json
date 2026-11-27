@@ -3,22 +3,22 @@
     "rochester": {
       "key": "rochester",
       "name": "Rochester, NY",
-      "label": "Rochester, NY",
-      "lat": 43.26,
-      "lon": -77.69
+      "label": "Rochester, NY (Monroe County)",
+      "lat": 43.16,
+      "lon": -77.61
     },
     "fairport": {
       "key": "fairport",
       "name": "Fairport, NY",
-      "label": "Fairport Canal",
-      "lat": 43.10,
+      "label": "Fairport, NY (Erie Canal)",
+      "lat": 43.1,
       "lon": -77.44
     },
     "long_pond": {
       "key": "long_pond",
-      "name": "Long Pond, Greece NY",
+      "name": "Greece, NY",
       "label": "Greece, NY (Lake Ontario shore)",
-      "lat": 43.26,
+      "lat": 43.21,
       "lon": -77.69
     }
   },
@@ -28,8 +28,8 @@
       "name": "Rochester temperature probe (sim)",
       "locationKey": "rochester",
       "type": "temperature",
-      "lat": 43.26,
-      "lon": -77.69,
+      "lat": 43.16,
+      "lon": -77.61,
       "unit": "F"
     },
     {
@@ -37,16 +37,16 @@
       "name": "Rochester humidity node (sim)",
       "locationKey": "rochester",
       "type": "humidity",
-      "lat": 43.26,
-      "lon": -77.69,
+      "lat": 43.16,
+      "lon": -77.61,
       "unit": "%"
     },
     {
       "id": "iot-fairport-wind",
-      "name": "Fairport canal wind cup",
+      "name": "Fairport wind cup (sim)",
       "locationKey": "fairport",
       "type": "wind",
-      "lat": 43.10,
+      "lat": 43.1,
       "lon": -77.44,
       "unit": "mph"
     }
@@ -130,7 +130,7 @@
       "tempF": 54,
       "humidityPct": 78,
       "windMph": 7,
-      "text": "Clear over the pond"
+      "text": "Clear near the lake"
     }
   },
   "seedForecast": {

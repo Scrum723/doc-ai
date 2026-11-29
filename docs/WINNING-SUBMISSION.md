@@ -47,7 +47,7 @@ Even if you have not clicked around the console yourself, the project was alread
 ### A. Sign in and land in the right place
 
 1. Open https://console.aws.amazon.com/
-2. Sign in as the account that owns Doc AI (contact on the account is Charles Clottin / `cclottin`).
+2. Sign in as the account that owns Doc AI (contact on the account is Scrum723).
 3. Top-right region → **US East (N. Virginia) `us-east-1`**. Wrong region = empty Lambda list.
 4. Search bar → type **Lambda** → open **Lambda**.
 

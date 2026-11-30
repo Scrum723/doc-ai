@@ -109,10 +109,10 @@ Only if you want the extra prize track: document that Doc AI runs on **AWS Lambd
 
 ## 4. From-scratch rebuild (only if the function is gone)
 
-Do this on a machine with Node 22+, AWS CLI logged in, and the repo at `C:\Users\cclot\doc-ai`.
+Do this on a machine with Node 22+, AWS CLI logged in, and the repo at `C:\path\to\doc-ai`.
 
 ```powershell
-cd C:\Users\cclot\doc-ai
+cd C:\path\to\doc-ai
 npm test
 npm run build:lambda
 # produces dist-lambda.zip

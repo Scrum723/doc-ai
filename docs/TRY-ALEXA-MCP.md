@@ -10,14 +10,14 @@
 - Chat UI on `/` is an Echo Show **simulator** that is a real MCP client (`initialize`, `tools/list`, `tools/call`). Alexa+ is still the LLM.
 
 ```powershell
-cd C:\Users\cclot\doc-ai
+cd C:\path\to\doc-ai
 node deploy/mcp-smoke.mjs https://cub7un5uilxww5uvdef6vjbkqm0ltpiq.lambda-url.us-east-1.on.aws
 ```
 
 ## Local
 
 ```powershell
-cd C:\Users\cclot\doc-ai
+cd C:\path\to\doc-ai
 npm run dev
 # http://127.0.0.1:8790/mcp
 ```
